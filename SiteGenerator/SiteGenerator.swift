@@ -104,12 +104,13 @@ struct SiteGenerator {
         let serialItems = serials.tagItems
         for serialItem in serialItems {
             let page = TagItemPage(serialItem)
-            page.setTitle(serialItem.key)
-            writer.writeSerialItemPage(serialItem, page.render())
             if page.key == page.portalTitle {
                 let basicPage = PostBasicPage(serialItem.itemPosts, basicTitle: page.key)
                 basicPage.setTitle(page.key)
                 writer.writePortalPage(basicPage.render())
+            } else {
+                page.setTitle(serialItem.key)
+                writer.writeSerialItemPage(serialItem, page.render())
             }
         }
 

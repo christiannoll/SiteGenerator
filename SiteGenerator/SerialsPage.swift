@@ -10,7 +10,8 @@ class SerialsPage : Page {
     
     override func renderContent() -> SmlNode {
         var mainChildren: [SmlNode] = [newLine]
-        mainChildren.append(serials.renderTags())
+        let filteredSerials = filterSerials()
+        mainChildren.append(filteredSerials.renderTags())
         
         mainChildren.append(newLine)
         return main(mainChildren)
@@ -18,5 +19,13 @@ class SerialsPage : Page {
     
     func setTitle() {
         setTitle(serialsTitle)
+    }
+    
+    private func filterSerials() -> Serials {
+        var filteredTagItems = [TagItem]()
+        for tagItem in serials.tagItems where tagItem.key != portalTitle{
+            filteredTagItems.append(tagItem)
+        }
+        return Serials(tagItems: filteredTagItems)
     }
 }

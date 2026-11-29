@@ -17,6 +17,10 @@ class Tags {
         _tagItems = []
     }
     
+    init(tagItems: [TagItem]) {
+        _tagItems = tagItems
+    }
+    
     func sort() {
         _tagItems.sort { $0.key < $1.key }
     }
