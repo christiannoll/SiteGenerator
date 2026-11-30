@@ -6642,4 +6642,12 @@
 	<index><i>Artificial Intelligence</i><i>Programmierung</i></index>
 	<tags><t>Technologie</t><t>Informatik</t></tags>
 </item>
+<item type="image" height="200" width="200">
+	<name>leaf</name>
+	<title>Das Blatt</title>
+	<data>leaf_small.png</data>
+	<date>01.12.2026</date>
+	<index></index>
+	<tags><t>Foto</t></tags>
+</item>
 </content>
