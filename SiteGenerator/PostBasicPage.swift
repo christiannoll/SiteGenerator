@@ -15,7 +15,7 @@ class PostBasicPage: Page {
         let h_1 = h1([.text(basicTitle)])
         mainChildren.append(h_1)
 
-        for post in posts {
+        for post in posts.reversed() {
             mainChildren.append(post.renderBasicPost())
         }
 
