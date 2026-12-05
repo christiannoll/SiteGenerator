@@ -3,7 +3,10 @@ import Foundation
 class Tags {
     
     fileprivate var _tagItems: [TagItem]
-    fileprivate var headerText = SiteGeneratorEnv.forGerman() ? "Kategorien" : "Tags"
+    
+    var headerText: String {
+        SiteGeneratorEnv.forGerman() ? "Kategorien" : "Tags"
+    }
     
     var tagItems: [TagItem] {
         get { return _tagItems }
@@ -88,6 +91,10 @@ class TagsFactory {
 
 class Serials : Tags {
     
+    override var headerText: String {
+        SiteGeneratorEnv.forGerman() ? "Serien" : "Serials"
+    }
+    
     fileprivate override func getTagItems(_ post: Item) -> [TagItem] {
         var tagItems: [TagItem] = []
         for serial in post.serials {
@@ -114,7 +121,6 @@ class SerialsFactory {
     
     func createSerials(_ posts: [Item]) -> Serials {
         let serials = Serials()
-        serials.headerText = SiteGeneratorEnv.forGerman() ? "Serien" : "Serials"
 
         for post in posts {
             serials.addPost(post)
