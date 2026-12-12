@@ -6669,4 +6669,13 @@
 	<index><i>Review</i></index>
 	<tags><t>General</t></tags>
 </item>
+<item type="image" height="200" width="200">
+	<name>georg_elser</name>
+	<title>Georg Elser</title>
+	<data>georg_elser_small.jpg</data>
+	<date>13.12.2026</date>
+	<index></index>
+	<tags><t>Photo</t></tags>
+	<serial>Photos: Faces</serial>
+</item>
 </content>
