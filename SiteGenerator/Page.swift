@@ -16,6 +16,10 @@ class Page {
         get { SiteGeneratorEnv.forGerman() ? "Kategorien" : "Tags" }
     }
     
+    var linksTitle: String {
+        get { "Links" }
+    }
+    
     var indexTitle: String {
         get { "Index" }
     }

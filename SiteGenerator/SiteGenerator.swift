@@ -19,6 +19,16 @@ extension String {
     }
 }
 
+extension String {
+    func capitalizingFirstLetter() -> String {
+        prefix(1).uppercased() + dropFirst()
+    }
+
+    mutating func capitalizeFirstLetter() {
+        self = capitalizingFirstLetter()
+    }
+}
+
 struct SiteGenerator {
     
     private let posts: [Item]
@@ -112,6 +122,19 @@ struct SiteGenerator {
                 page.setTitle(serialItem.key)
                 writer.writeSerialItemPage(serialItem, page.render())
             }
+        }
+        
+        let linksFactory = LinksFactory()
+        let links = linksFactory.createLinks(posts)
+        let linksPage = LinksPage(links)
+        linksPage.setTitle()
+        writer.writeLinksPage(linksPage.render())
+        
+        let linkItems = links.tagItems
+        for linkItem in linkItems {
+            let page = LinkItemPage(linkItem)
+            page.setTitle(linkItem.key)
+            writer.writeLinksItemPage(linkItem, page.render())
         }
 
         if (SiteGeneratorEnv.forGerman()) {

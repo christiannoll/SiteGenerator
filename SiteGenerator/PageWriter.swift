@@ -55,6 +55,10 @@ class PageWriter {
     public func writeSerialsPage(_ content: String) {
         writeHtmlFile(content, "serials/", "index.html")
     }
+    
+    public func writeLinksPage(_ content: String) {
+        writeHtmlFile(content, "links/", "index.html")
+    }
 
     public func writePortalPage(_ content: String) {
         writeHtmlFile(content, "portal/", "index.html")
@@ -67,6 +71,11 @@ class PageWriter {
     
     public func writeSerialItemPage(_ tagItem: TagItem, _ content: String) {
         let relPath = "serials/" + tagItem.key.convertToUrlPath() + "/"
+        writeHtmlFile(content, relPath, "index.html")
+    }
+    
+    public func writeLinksItemPage(_ tagItem: TagItem, _ content: String) {
+        let relPath = "links/" + tagItem.key.convertToUrlPath() + "/"
         writeHtmlFile(content, relPath, "index.html")
     }
     

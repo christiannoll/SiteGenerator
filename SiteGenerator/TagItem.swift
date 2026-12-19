@@ -38,11 +38,15 @@ class TagItem {
         return tagItemPosts
     }
     
-    private func createLinkUrl() -> String {
-        return Page.baseUrl + folderName + key.convertToUrlPath() + "/"
+    var count: Int {
+        posts.count
     }
     
-    private func createLinkTitle() -> SmlNode {
-        return .text(key + " (" + String(posts.count) + ")")
+    func createLinkTitle() -> SmlNode {
+        return .text(key + " (" + String(count) + ")")
+    }
+    
+    private func createLinkUrl() -> String {
+        return Page.baseUrl + folderName + key.convertToUrlPath() + "/"
     }
 }
