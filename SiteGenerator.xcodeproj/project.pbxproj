@@ -10,6 +10,10 @@
 		D60667612396E2A100F7B79E /* PostPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = D60667602396E2A100F7B79E /* PostPage.swift */; };
 		D60B488F23B160DC005E57EF /* CsvWriter.swift in Sources */ = {isa = PBXBuildFile; fileRef = D60B488E23B160DC005E57EF /* CsvWriter.swift */; };
 		D6112D2623A8187300140519 /* PageLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6112D2523A8187300140519 /* PageLoader.swift */; };
+		D631551C30D70D1600780CBE /* Serials.swift in Sources */ = {isa = PBXBuildFile; fileRef = D631551B30D70D1300780CBE /* Serials.swift */; };
+		D631551D30D70D1600780CBE /* Serials.swift in Sources */ = {isa = PBXBuildFile; fileRef = D631551B30D70D1300780CBE /* Serials.swift */; };
+		D631551F30D70DDA00780CBE /* Links.swift in Sources */ = {isa = PBXBuildFile; fileRef = D631551E30D70DD700780CBE /* Links.swift */; };
+		D631552030D70DDA00780CBE /* Links.swift in Sources */ = {isa = PBXBuildFile; fileRef = D631551E30D70DD700780CBE /* Links.swift */; };
 		D63B510C23996704001E7E7B /* ArchiveMonth.swift in Sources */ = {isa = PBXBuildFile; fileRef = D63B510B23996704001E7E7B /* ArchiveMonth.swift */; };
 		D63B510E2399673E001E7E7B /* ArchiveYear.swift in Sources */ = {isa = PBXBuildFile; fileRef = D63B510D2399673E001E7E7B /* ArchiveYear.swift */; };
 		D63B5110239997FA001E7E7B /* ArchivePage.swift in Sources */ = {isa = PBXBuildFile; fileRef = D63B510F239997FA001E7E7B /* ArchivePage.swift */; };
@@ -175,6 +179,8 @@
 		D60667602396E2A100F7B79E /* PostPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostPage.swift; sourceTree = "<group>"; };
 		D60B488E23B160DC005E57EF /* CsvWriter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CsvWriter.swift; sourceTree = "<group>"; };
 		D6112D2523A8187300140519 /* PageLoader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PageLoader.swift; sourceTree = "<group>"; };
+		D631551B30D70D1300780CBE /* Serials.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Serials.swift; sourceTree = "<group>"; };
+		D631551E30D70DD700780CBE /* Links.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Links.swift; sourceTree = "<group>"; };
 		D63B510B23996704001E7E7B /* ArchiveMonth.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArchiveMonth.swift; sourceTree = "<group>"; };
 		D63B510D2399673E001E7E7B /* ArchiveYear.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArchiveYear.swift; sourceTree = "<group>"; };
 		D63B510F239997FA001E7E7B /* ArchivePage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArchivePage.swift; sourceTree = "<group>"; };
@@ -298,7 +304,6 @@
 		D676120B237F43960042F55D /* SiteGenerator */ = {
 			isa = PBXGroup;
 			children = (
-				D6CD4DB930D669AA0021BBB4 /* LinkItem.swift */,
 				D6C42DF628A8E2B30066D47D /* AdvancedSearchPage.swift */,
 				D67A74F62CBEEB7700FCB917 /* AppWriter.swift */,
 				D699D538239AADCC006FE271 /* Archive.swift */,
@@ -324,8 +329,10 @@
 				D6C26E6C23C0AF1B0014634C /* IndexItemPage.swift */,
 				D699D534239AA695006FE271 /* IndexPage.swift */,
 				D69221C323818FEB0007E774 /* Item.swift */,
+				D6CD4DB930D669AA0021BBB4 /* LinkItem.swift */,
 				D6DB915A30D533E8004BFF7C /* LinkItemPage.swift */,
 				D69D533D24535669005F618E /* LinkParser.swift */,
+				D631551E30D70DD700780CBE /* Links.swift */,
 				D6DB915430D52638004BFF7C /* LinksPage.swift */,
 				D676120C237F43960042F55D /* main.swift */,
 				D6ADD6532385DAF9005C0495 /* MarkdownNode.swift */,
@@ -352,6 +359,7 @@
 				D6E8D2A1244B3A1500605EEF /* SearchItem.swift */,
 				D6E8D29F244B38FA00605EEF /* SearchItems.swift */,
 				D6E8D29D244B384C00605EEF /* SearchPage.swift */,
+				D631551B30D70D1300780CBE /* Serials.swift */,
 				D6B1D68623F1F1AA00BE317E /* SerialsPage.swift */,
 				D6E1929B23A77A82006A7A5C /* SiteGenerator.swift */,
 				D6578DD9257120E00029C761 /* SiteGeneratorEnv.swift */,
@@ -572,6 +580,8 @@
 				D6CE5C6F27357B3F007DD925 /* StatisticPostItem.swift in Sources */,
 				D63B510E2399673E001E7E7B /* ArchiveYear.swift in Sources */,
 				D6C42DF728A8E2B30066D47D /* AdvancedSearchPage.swift in Sources */,
+				D631551C30D70D1600780CBE /* Serials.swift in Sources */,
+				D631551F30D70DDA00780CBE /* Links.swift in Sources */,
 				D699D541239AEBAE006FE271 /* TagItem.swift in Sources */,
 				D6CD4DBA30D669B30021BBB4 /* LinkItem.swift in Sources */,
 				D63B5110239997FA001E7E7B /* ArchivePage.swift in Sources */,
@@ -591,6 +601,7 @@
 				D6FF02852C0C790D003CA2EC /* PersonsRegister.swift in Sources */,
 				D6FF02862C0C790D003CA2EC /* ExperimentsPage.swift in Sources */,
 				D6FF02872C0C790D003CA2EC /* SearchPage.swift in Sources */,
+				D631552030D70DDA00780CBE /* Links.swift in Sources */,
 				D6FF02882C0C790D003CA2EC /* TimelinePage.swift in Sources */,
 				D6FF02892C0C790D003CA2EC /* IndexItem.swift in Sources */,
 				D6FF028A2C0C790D003CA2EC /* RegisterItem.swift in Sources */,
@@ -642,6 +653,7 @@
 				D6FF027D2C0C78CC003CA2EC /* PageWriter.swift in Sources */,
 				D6EADB342FDD886E00E45E9B /* PostBasicPage.swift in Sources */,
 				D6F303A523AC30220012F659 /* UnitTest.swift in Sources */,
+				D631551D30D70D1600780CBE /* Serials.swift in Sources */,
 				D6FF027B2C0C77D7003CA2EC /* YearParser.swift in Sources */,
 				D6FF02772C0C7712003CA2EC /* FormatBuilder.swift in Sources */,
 				D6F303AF23AC31AC0012F659 /* MarkdownTokenizer.swift in Sources */,
