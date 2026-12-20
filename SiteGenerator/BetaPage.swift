@@ -21,7 +21,7 @@ class BetaPage : Page {
     func getListItems() -> [SmlNode] {
         var ulChildren: [SmlNode] = []
         
-        ulChildren.append(renderItem(statisticsTitle, "statistic"))
+        ulChildren.append(renderItem(linksTitle, "links"))
         ulChildren.append(newLine)
         
         ulChildren.append(renderItem(timelineTitle, "timeline"))
@@ -52,6 +52,9 @@ class BetaPage : Page {
         ulChildren.append(newLine)
 
         ulChildren.append(renderItem(aiTitle, "ai"))
+        ulChildren.append(newLine)
+        
+        ulChildren.append(renderItem(statisticsTitle, "statistic"))
         ulChildren.append(newLine)
 
         ulChildren.append(renderItem(experimentsTitle + " 🔬", "experiments"))
