@@ -21,6 +21,9 @@ class BetaPage : Page {
     func getListItems() -> [SmlNode] {
         var ulChildren: [SmlNode] = []
         
+        ulChildren.append(renderItem(artTitle, "art"))
+        ulChildren.append(newLine)
+        
         ulChildren.append(renderItem(linksTitle, "links"))
         ulChildren.append(newLine)
         
