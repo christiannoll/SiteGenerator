@@ -13,111 +13,111 @@ class Page {
     private var title = "v.n.z.n"
     
     var tagsTitle: String {
-        get { SiteGeneratorEnv.forGerman() ? "Kategorien" : "Tags" }
+        SiteGeneratorEnv.forGerman() ? "Kategorien" : "Tags"
     }
     
     var linksTitle: String {
-        get { "Links" }
+        "Links"
     }
     
     var indexTitle: String {
-        get { "Index" }
+        "Index"
     }
     
     var searchTitle: String {
-        get { SiteGeneratorEnv.forGerman() ? "Suche" : "Search" }
+        SiteGeneratorEnv.forGerman() ? "Suche" : "Search"
     }
     
     var serialsTitle: String {
-        get { SiteGeneratorEnv.forGerman() ? "Serien" : "Serials" }
+        SiteGeneratorEnv.forGerman() ? "Serien" : "Serials"
     }
     
     var metaTitle: String {
-        get { "Meta" }
+        "Meta"
     }
 
     var artTitle: String {
-        get { "Art" }
+        "Art"
     }
 
     var impressumTitle: String {
-        get { SiteGeneratorEnv.forGerman() ? "Impressum" : "Contact" }
+        SiteGeneratorEnv.forGerman() ? "Impressum" : "Contact"
     }
     
     var statisticsTitle: String {
-        get { SiteGeneratorEnv.forGerman() ? "Statistik" : "Statistics" }
+        SiteGeneratorEnv.forGerman() ? "Statistik" : "Statistics"
     }
     
     var timelineTitle: String {
-        get { "Timeline" }
+        "Timeline"
     }
     
     var personsTitle: String {
-        get { SiteGeneratorEnv.forGerman() ? "Personen" : "People" }
+        SiteGeneratorEnv.forGerman() ? "Personen" : "People"
     }
     
     var moviesTitle: String {
-        get { SiteGeneratorEnv.forGerman() ? "Filme" : "Movies" }
+        SiteGeneratorEnv.forGerman() ? "Filme" : "Movies"
     }
     
     var booksTitle: String {
-        get { SiteGeneratorEnv.forGerman() ? "Bücher" : "Books" }
+        SiteGeneratorEnv.forGerman() ? "Bücher" : "Books"
     }
     
     var photosTitle: String {
-        get { SiteGeneratorEnv.forGerman() ? "Fotos" : "Photos" }
+        SiteGeneratorEnv.forGerman() ? "Fotos" : "Photos"
     }
     
     var wordCloudTitle: String {
-        get { SiteGeneratorEnv.forGerman() ? "Themenwolke" : "Topics Cloud" }
+        SiteGeneratorEnv.forGerman() ? "Themenwolke" : "Topics Cloud"
     }
     
     var personCloudTitle: String {
-        get { SiteGeneratorEnv.forGerman() ? "Personenwolke" : "People Cloud" }
+        SiteGeneratorEnv.forGerman() ? "Personenwolke" : "People Cloud"
     }
 
     var portalTitle: String {
-        get { SiteGeneratorEnv.forGerman() ? "Das Portal" : "The Portal"}
+        SiteGeneratorEnv.forGerman() ? "Das Portal" : "The Portal"
     }
 
     var storiesTitle: String {
-        get { SiteGeneratorEnv.forGerman() ? "Kurzgeschichten" : "Short Stories"}
+        SiteGeneratorEnv.forGerman() ? "Kurzgeschichten" : "Short Stories"
     }
 
     var aiTitle: String {
-        get { SiteGeneratorEnv.forGerman() ? "Artificial Intelligence" : "Artificial Intelligence"}
+        SiteGeneratorEnv.forGerman() ? "Artificial Intelligence" : "Artificial Intelligence"
     }
 
     var experimentsTitle: String {
-        get { SiteGeneratorEnv.forGerman() ? "Experimente" : "Experiments"}
+        SiteGeneratorEnv.forGerman() ? "Experimente" : "Experiments"
     }
     
     var whatsNewTitle: String {
-        get { "What's new?" }
+        "What's new?"
     }
 
     var vnznAppTitle: String {
-        get { "vnzn.App" }
+        "vnzn.App"
     }
 
     var themeYourDayAppTitle: String {
-        get { "ThemeYourDay.app" }
+        "ThemeYourDay.app"
     }
 
     var advancedSearchTitle: String {
-        get { SiteGeneratorEnv.forGerman() ? "Erweiterte Suche" : "Advanced Search"}
+        SiteGeneratorEnv.forGerman() ? "Erweiterte Suche" : "Advanced Search"
     }
     
     var shuffledHomepageTitle: String {
-        get { SiteGeneratorEnv.forGerman() ? "Auf gut Glück!" : "I'm Feeling Lucky" }
+        SiteGeneratorEnv.forGerman() ? "Auf gut Glück!" : "I'm Feeling Lucky"
     }
     
     var maxHomepageTitle: String {
-        get { SiteGeneratorEnv.forGerman() ? "Ein langer Strom" : "A long stream" }
+        SiteGeneratorEnv.forGerman() ? "Ein langer Strom" : "A long stream"
     }
     
     var errorTitle: String {
-        get { SiteGeneratorEnv.forGerman() ? "Fehler" : "Error" }
+        SiteGeneratorEnv.forGerman() ? "Fehler" : "Error"
     }
     
     var metaDescriptionContent: String {
