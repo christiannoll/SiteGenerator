@@ -6698,4 +6698,13 @@
 	<tags><t>Literature</t></tags>
 	<serial>Quotes</serial>
 </item>
+<item type="image" height="200" width="200">
+	<name>poster27</name>
+	<title>Poster</title>
+	<data>poster27_small.jpg</data>
+	<date>25.12.2026</date>
+	<index></index>
+	<tags><t>Photo</t></tags>
+	<serial>Photos: Poster</serial>
+</item>
 </content>
