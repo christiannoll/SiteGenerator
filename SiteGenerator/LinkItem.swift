@@ -10,9 +10,9 @@ class LinkItem: TagItem {
     
     override func renderTagItemPosts() -> [SmlNode] {
         var liChildren: [SmlNode] = []
-        let sortedLinks = links.sorted { $0.key < $1.key }
+        let sortedLinks = links.sorted { $0.value < $1.value }
         for (url, title) in sortedLinks {
-            let htmlLink = a([href => url], [.text(sanitizeLinkTitle(title))])
+            let htmlLink = a([href => url], [.text(title)])
             let l = li([htmlLink])
             liChildren.append(l)
             liChildren.append(newLine)
@@ -35,7 +35,7 @@ class LinkItem: TagItem {
         for link in post.links {
             let urlString = link.key
             if urlString.contains("wikipedia.org") {
-                links[link.key] = link.value
+                links[link.key] = sanitizeLinkTitle(link.value)
             }
         }
     }
