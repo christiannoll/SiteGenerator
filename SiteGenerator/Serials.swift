@@ -1,11 +1,3 @@
-//
-//  Serials.swift
-//  SiteGenerator
-//
-//  Created by Christian Noll on 19.12.26.
-//  Copyright © 2026 Christian. All rights reserved.
-//
-
 class Serials : Tags {
     
     override var headerText: String {

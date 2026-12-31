@@ -427,7 +427,7 @@ class Page {
         var footerChildren: [SmlNode] = [newLine, tab]
         
         var pChildren: [SmlNode] = []
-        pChildren.append(.text("© 2019-2026 "))
+        pChildren.append(.text("© 2019-2027 "))
         let link = a([href => Page.baseUrl], ["Christian Noll"])
         pChildren.append(link)
         
