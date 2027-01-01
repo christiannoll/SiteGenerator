@@ -6725,4 +6725,12 @@
 	<tags><t>Biology</t></tags>
 	<serial>Interviews</serial>
 </item>
+<item type="text" format="normal">
+	<name>message_to_the_reader</name>
+	<title>A Message to the Reader</title>
+	<data>If you're reading this and you're human, then this is for you. If you're not sure, you can check [here](https://en.wikipedia.org/wiki/Human).</data>
+	<date>02.01.2027</date>
+	<index><i>Human</i></index>
+	<tags><t>General</t></tags>
+</item>
 </content>

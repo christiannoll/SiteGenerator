@@ -6722,4 +6722,12 @@
 	<tags><t>Biologie</t></tags>
 	<serial>Interviews</serial>
 </item>
+<item type="text" format="normal">
+	<name>message_to_the_reader</name>
+	<title>Botschaft an den Leser</title>
+	<data>Wenn du das liest und ein Mensch bist, dann ist das für Dich. Falls Du Dir nicht sicher bist, kannst Du das [hier](https://de.wikipedia.org/wiki/Mensch) überprüfen.</data>
+	<date>02.01.2027</date>
+	<index><i>Mensch</i></index>
+	<tags><t>Allgemein</t></tags>
+</item>
 </content>
